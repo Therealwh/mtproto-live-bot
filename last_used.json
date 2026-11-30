@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=logapo72.kelpmoor.xyz&port=443&secret=ee2ad112aa3c927eb2ebec44fd1733cc496f7a6f6e2e7275",
-  "at": "2026-11-30T12:00:59+03:00"
- },
- {
-  "link": "tg://proxy?server=opal.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f70616c2e7061706572746561706f742e636f6d",
-  "at": "2026-11-30T12:00:59+03:00"
- },
- {
-  "link": "tg://proxy?server=lolole47.tidelark.cc&port=443&secret=ee39c068a9eef03a858d82c840c0b3728b706574726f766963682e7275",
-  "at": "2026-11-30T12:00:59+03:00"
- },
- {
-  "link": "tg://proxy?server=mtpr.telehelp.top&port=443&secret=ee6dd72a6f4ad06b2439db0389237e417364726976652e676f6f676c652e636f6d",
-  "at": "2026-11-30T12:00:59+03:00"
- },
- {
   "link": "tg://proxy?server=ruby.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94727562792e76656c76657477696e646f772e6363",
   "at": "2026-11-30T13:00:57+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=echo.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d",
   "at": "2026-11-30T19:01:05+03:00"
+ },
+ {
+  "link": "tg://proxy?server=www-tv5-sportnews.iribbtv98.com.tr&port=33895&secret=ee8df7f7f68798e6d5bca5e68bc54f1f9e7777772e676f6f676c652e636f6d",
+  "at": "2026-11-30T20:01:03+03:00"
+ },
+ {
+  "link": "tg://proxy?server=gapolo64.kelpmoor.xyz&port=443&secret=eefa048bc9fcc498244c3c7c8b2c2388d562726f777365722e79616e6465782e7275",
+  "at": "2026-11-30T20:01:03+03:00"
+ },
+ {
+  "link": "tg://proxy?server=super-hero-iran.ir.mausjakaqd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
+  "at": "2026-11-30T20:01:03+03:00"
+ },
+ {
+  "link": "tg://proxy?server=visu60.sorrelbay.xyz&port=443&secret=ee779e9f58a7841578350dfd6d464f462062726f777365722e79616e6465782e7275",
+  "at": "2026-11-30T20:01:03+03:00"
  }
 ]
