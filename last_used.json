@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=79.137.196.223&port=13443&secret=eee06596f5753c0dc9b56fe4864a4665e57777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-11-29T23:00:57+03:00"
- },
- {
-  "link": "tg://proxy?server=api-endpoint.burgerking.fun&port=4443&secret=eef4070d44706a556df403944c7c8aa8236170692d656e64706f696e742e6275726765726b696e672e66756e",
-  "at": "2026-11-29T23:00:57+03:00"
- },
- {
-  "link": "tg://proxy?server=nyne50.sorrelbay.xyz&port=443&secret=ee302cabde68f0b8c57ca48b73072cd276786170692e6f7a6f6e2e7275",
-  "at": "2026-11-29T23:00:57+03:00"
- },
- {
-  "link": "tg://proxy?server=quackton.life&port=443&secret=ee65fc7553a1f5ca8b50b71c015b38722479616e6465782e7275",
-  "at": "2026-11-29T23:00:57+03:00"
- },
- {
   "link": "tg://proxy?server=87.248.129.53&port=15&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
   "at": "2026-11-30T00:00:57+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=alo.acharbashi.info&port=4515&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d",
   "at": "2026-11-30T06:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=losuny65.quietfjord.click&port=443&secret=ee214011ba04108a7b1836df3a5e918b3b6c6f73756e7936352e7175696574666a6f72642e636c69636b",
+  "at": "2026-11-30T07:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=kasu10.tidelark.cc&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56b61737531302e746964656c61726b2e6363",
+  "at": "2026-11-30T07:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=79.137.196.223&port=3443&secret=eeee33159ebd0ee0dcafef811a9bc7c2ab8d7777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-11-30T07:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=england.sovra.ir&port=42511&secret=eef1df49cc6a1e3c6c3c1f0140f12a9dea7777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-11-30T07:00:55+03:00"
  }
 ]
