@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=strait-of-hormuz.ir.jursdheks.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
-  "at": "2026-12-01T11:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=99099099.cyou&port=443&secret=ee79baebf52477789067b7aca1a67245b8626973636f7474692e79656b74616e65742e",
-  "at": "2026-12-01T11:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=this-is.fastnet-vpn.xyz&port=4443&secret=ee466f3ef394f7c682a47b604deda898ea746869732d69732e666173746e65742d76706e2e78797a",
-  "at": "2026-12-01T11:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=top.proxynet.tech&port=443&secret=ee59d1ef95ab03cfeaebb18b0a529ad5e6746f702e70726f78796e65742e74656368",
-  "at": "2026-12-01T11:00:58+03:00"
- },
- {
   "link": "tg://proxy?server=pozo12.saltfern.xyz&port=443&secret=ee14697011e0c73f03e95d7b6919a2252b706f7a6f31322e73616c746665726e2e78797a",
   "at": "2026-12-01T12:00:57+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=gany40.ashwren.xyz&port=8443&secret=ee302cabde68f0b8c57ca48b73072cd27662726f777365722e79616e6465782e7275",
   "at": "2026-12-01T18:01:03+03:00"
+ },
+ {
+  "link": "tg://proxy?server=akenai.tg&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
+  "at": "2026-12-01T19:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=super-hero-iran.ir.mausjakaqd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
+  "at": "2026-12-01T19:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=edgespindle.org&port=443&secret=eebec6acb2a5464709485d7cbeedd8612b686f66662e7275",
+  "at": "2026-12-01T19:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=t3.myrka.digital&port=444&secret=ee8888777766665555444433332222111174332e6d79726b612e6469676974616c",
+  "at": "2026-12-01T19:01:01+03:00"
  }
 ]
