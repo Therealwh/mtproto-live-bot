@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=79.137.196.223&port=18443&secret=eefd7ec32323aa5b4fc5cdd6b7dd28836a7777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-12-01T23:00:57+03:00"
- },
- {
-  "link": "tg://proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d",
-  "at": "2026-12-01T23:00:57+03:00"
- },
- {
-  "link": "tg://proxy?server=156.229.160.116&port=5203&secret=eea09f796ed6891c5b7afb9d9019e9a350617a7572652e6d6963726f736f66742e636f6d",
-  "at": "2026-12-01T23:00:57+03:00"
- },
- {
-  "link": "tg://proxy?server=room.talebi.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
-  "at": "2026-12-01T23:00:57+03:00"
- },
- {
   "link": "tg://proxy?server=should.be.wake.up.ir.yfdhjderkig.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
   "at": "2026-12-02T00:01:02+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=mt.wexproxy.com&port=8443&secret=ee426fd6b96aaad73409bacd2b4653be47636c6f7564666c6172652e636f6d",
   "at": "2026-12-02T06:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=www-tv5-sportnews.iribbtv98.com.tr&port=33895&secret=ee8df7f7f68798e6d5bca5e68bc54f1f9e7777772e676f6f676c652e636f6d",
+  "at": "2026-12-02T07:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=87.248.129.13&port=15&secret=ee1603010200010001fc030386e24c3add63646e2e79656b74616e65742e636f6d",
+  "at": "2026-12-02T07:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=185.214.101.204&port=8443&secret=ee4a5fca6f70a8d6f40d48660c7ab8f16c7777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-02T07:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=khodeshe.ir.abcyrajslklhga.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
+  "at": "2026-12-02T07:00:55+03:00"
  }
 ]
