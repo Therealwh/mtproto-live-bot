@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=bushehr.ir.hdhdhfdrde.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
-  "at": "2026-12-03T21:01:00+03:00"
- },
- {
-  "link": "tg://proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
-  "at": "2026-12-03T21:01:00+03:00"
- },
- {
-  "link": "tg://proxy?server=cdncrest.org&port=443&secret=eef552bc71f558e74dcdd4300a950b493c686f66662e7275",
-  "at": "2026-12-03T21:01:00+03:00"
- },
- {
-  "link": "tg://proxy?server=t1.lava-pro.ru&port=443&secret=eeee8a146043897a2cc8789f98227f3ae774312e6c6176612d70726f2e7275",
-  "at": "2026-12-03T21:01:00+03:00"
- },
- {
   "link": "tg://proxy?server=87.248.129.16&port=8443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
   "at": "2026-12-03T22:01:02+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=132.243.255.213&port=8443&secret=ee1cb716c75f62f696a1b8381a2261db637777772e7477697463682e7476",
   "at": "2026-12-04T04:01:29+03:00"
+ },
+ {
+  "link": "tg://proxy?server=43.165.180.203&port=443&secret=ee4eb8f095f3d51f6461ad723e6c39245763646e2e6a7364656c6976722e6e6574",
+  "at": "2026-12-04T05:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=79.137.196.223&port=21443&secret=ee70d02df07ecb5669b6eb010aba55eab07777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-04T05:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=tee.mobemouy.com&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
+  "at": "2026-12-04T05:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=tg7.lava-pro.ru&port=443&secret=eed3987eeb4ea8b2db13aead2cd561c6b57467372e6c6176612d70726f2e7275",
+  "at": "2026-12-04T05:00:56+03:00"
  }
 ]
