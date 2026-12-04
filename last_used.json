@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=box.lavazemi5.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
-  "at": "2026-12-04T17:01:07+03:00"
- },
- {
-  "link": "tg://proxy?server=for-iranian-users.ir.gole-baghche.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e697374617469632e666172616b61762e636f6d",
-  "at": "2026-12-04T17:01:07+03:00"
- },
- {
-  "link": "tg://proxy?server=ams2.tlgfast.com&port=443&secret=ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d",
-  "at": "2026-12-04T17:01:07+03:00"
- },
- {
-  "link": "tg://proxy?server=junior.ir.the-nice-mtproto.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
-  "at": "2026-12-04T17:01:07+03:00"
- },
- {
   "link": "tg://proxy?server=79.137.196.223&port=10443&secret=ee63fccdeb9951e5f99d66d274148278b97777772e636c6f7564666c6172652e636f6d",
   "at": "2026-12-04T18:01:04+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=he.fi.2.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d",
   "at": "2026-12-05T00:01:08+03:00"
+ },
+ {
+  "link": "tg://proxy?server=tg8.lava-pro.ru&port=443&secret=eef03739c4c35cebd9fb87e4508b98d5f07467382e6c6176612d70726f2e7275",
+  "at": "2026-12-05T01:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=connect.0xl1r.cfd&port=853&secret=eea1f31ce5039ccb8331e906d5ab00a31777622e7275",
+  "at": "2026-12-05T01:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=speed-speed.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
+  "at": "2026-12-05T01:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c",
+  "at": "2026-12-05T01:00:56+03:00"
  }
 ]
