@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=javar9.ir&port=443&secret=ee5f7ce28a2c4816c6c923dfd4d5630e01746f726f6263686573686f2e636f2e756b",
-  "at": "2026-12-05T02:01:00+03:00"
- },
- {
-  "link": "tg://proxy?server=mt.wexproxy.com&port=8443&secret=ee426fd6b96aaad73409bacd2b4653be47636c6f7564666c6172652e636f6d",
-  "at": "2026-12-05T02:01:00+03:00"
- },
- {
-  "link": "tg://proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d",
-  "at": "2026-12-05T02:01:00+03:00"
- },
- {
-  "link": "tg://proxy?server=kalalida.ir&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
-  "at": "2026-12-05T02:01:00+03:00"
- },
- {
   "link": "tg://proxy?server=he.de-nu.2.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d",
   "at": "2026-12-05T03:00:58+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
   "at": "2026-12-05T09:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=177.202.67.229&port=443&secret=ee59e09347d9a61afe7dfaa53d46d55bfd646576656c6f7065722e6e76696469612e636f6d",
+  "at": "2026-12-05T10:00:58+03:00"
+ },
+ {
+  "link": "tg://proxy?server=arrivals.fibrogenesis.mescal.pinoywebtv.com&port=443&secret=ee9353377ad19057817fbb0fbb759cb677647a656e2e7275",
+  "at": "2026-12-05T10:00:58+03:00"
+ },
+ {
+  "link": "tg://proxy?server=37.114.37.93&port=443&secret=ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d",
+  "at": "2026-12-05T10:00:58+03:00"
+ },
+ {
+  "link": "tg://proxy?server=rudmoain.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
+  "at": "2026-12-05T10:00:58+03:00"
  }
 ]
