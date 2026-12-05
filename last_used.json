@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=79.137.196.223&port=12443&secret=eebc63866dd7a052dbd741a691486a82127777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-12-05T11:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=www-tv5-sportnews.iribbtv98.com.tr&port=33895&secret=ee8df7f7f68798e6d5bca5e68bc54f1f9e7777772e676f6f676c652e636f6d",
-  "at": "2026-12-05T11:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=zagros.ir.ghsisncbv.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
-  "at": "2026-12-05T11:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=jtproxy.life&port=443&secret=eef0050d30441bab41f60acae779df0c40766473696e612e7275",
-  "at": "2026-12-05T11:00:56+03:00"
- },
- {
   "link": "tg://proxy?server=sensitizer.unparted.upscale.gmateleserye.com&port=443&secret=eec7aee1f820ac1fc748444dfe1bc8132b647a656e2e7275",
   "at": "2026-12-05T12:00:54+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=turbo-jet.balestic.ir.ghsisncbv.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
   "at": "2026-12-05T18:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=uk-02.rrhosting.eu&port=7960&secret=ee6670c1d7f2cb97920f59142e6044d4567777772e676f6f676c652e636f6d",
+  "at": "2026-12-05T19:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c",
+  "at": "2026-12-05T19:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=82.39.165.231&port=443&secret=eedb90c023c0d4c88896496f718461762c7777772e6d6963726f736f66742e636f6d",
+  "at": "2026-12-05T19:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=doktor.rastapor.org&port=443&secret=ee1603010200010001fc030386e24c3add6d656469612e737465616d706f77657265642e636f6d",
+  "at": "2026-12-05T19:00:57+03:00"
  }
 ]
