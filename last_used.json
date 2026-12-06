@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=n391810.tidalcache.com&port=443&secret=ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d",
-  "at": "2026-12-06T07:00:53+03:00"
- },
- {
-  "link": "tg://proxy?server=loneny11.tidelark.cc&port=443&secret=ee9267d78681726d5ff1bf826b750ba4ba6c6f6e656e7931312e746964656c61726b2e6363",
-  "at": "2026-12-06T07:00:53+03:00"
- },
- {
-  "link": "tg://proxy?server=lenelo33.mosswren.vip&port=443&secret=ee6ce7aa9636179a5f67366aaab4702a266c656e656c6f33332e6d6f73737772656e2e766970",
-  "at": "2026-12-06T07:00:53+03:00"
- },
- {
-  "link": "tg://proxy?server=surima18.quietfjord.click&port=443&secret=ee920a4026fcc79354d87c30db9280e578737572696d6131382e7175696574666a6f72642e636c69636b",
-  "at": "2026-12-06T07:00:53+03:00"
- },
- {
   "link": "tg://proxy?server=pk1.kobonatak.com&port=443&secret=ee884309eb0f71fc4f8ccdc2fa9cd5154b706b312e6b6f626f6e6174616b2e636f6d",
   "at": "2026-12-06T08:00:53+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=nick.ciaude.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
   "at": "2026-12-06T14:00:53+03:00"
+ },
+ {
+  "link": "tg://proxy?server=book.malavanann.co.uk&port=2053&secret=ee1603010200010001fc030386e24c3add706c61792e676f6f676c652e636f6d",
+  "at": "2026-12-06T15:00:52+03:00"
+ },
+ {
+  "link": "tg://proxy?server=akenai.tg&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
+  "at": "2026-12-06T15:00:52+03:00"
+ },
+ {
+  "link": "tg://proxy?server=api-endpoint.burgerking.fun&port=4443&secret=eef4070d44706a556df403944c7c8aa8236170692d656e64706f696e742e6275726765726b696e672e66756e",
+  "at": "2026-12-06T15:00:52+03:00"
+ },
+ {
+  "link": "tg://proxy?server=quackton.life&port=443&secret=ee65fc7553a1f5ca8b50b71c015b38722479616e6465782e7275",
+  "at": "2026-12-06T15:00:52+03:00"
  }
 ]
