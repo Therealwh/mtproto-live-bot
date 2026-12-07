@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=ghost.telehelp.top&port=443&secret=ee557d91e76213a83d8dabcca1014d4ea964726976652e676f6f676c652e636f6d",
-  "at": "2026-12-07T06:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=142.93.38.53&port=443&secret=ee3713766cc275f0e2777575fbff5005953134322d39332d33382d35332e73736c69702e696f",
-  "at": "2026-12-07T06:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=888.yuyan.one&port=28109&secret=eed7f63ccc1519df8129c841b9e9f5afcb7777772e6d6963726f736f66742e636f6d",
-  "at": "2026-12-07T06:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=polar.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d",
-  "at": "2026-12-07T06:00:56+03:00"
- },
- {
   "link": "tg://proxy?server=box.lavazemi5.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
   "at": "2026-12-07T07:00:52+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=full-vasl.ir-xyz.gdhbvjshjrf.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
   "at": "2026-12-07T13:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=79.137.196.223&port=2053&secret=eeee1701dff011da0ee1313d584fc565187777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-07T14:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=rasm.tigerdr.info&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
+  "at": "2026-12-07T14:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=89.124.95.185&port=8443&secret=ee6403877430086085167456439119957338392e3132342e39352e313835",
+  "at": "2026-12-07T14:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=always.for.you.ir.mausjakaqd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e6963646e2e79656b74616e65742e636f6d",
+  "at": "2026-12-07T14:00:59+03:00"
  }
 ]
