@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=core.proxynet.one&port=443&secret=ee4979a9ce2ee71a636dcf3b305825745a636f72652e70726f78796e65742e6f6e65",
-  "at": "2026-12-07T08:00:55+03:00"
- },
- {
-  "link": "tg://proxy?server=male58.mosswren.vip&port=443&secret=ee899032aa75159cc1d735f15e7a0e3a6e6d616c6535382e6d6f73737772656e2e766970",
-  "at": "2026-12-07T08:00:55+03:00"
- },
- {
-  "link": "tg://proxy?server=177.202.67.229&port=443&secret=ee59e09347d9a61afe7dfaa53d46d55bfd646576656c6f7065722e6e76696469612e636f6d",
-  "at": "2026-12-07T08:00:55+03:00"
- },
- {
-  "link": "tg://proxy?server=m4in-fr4mes-are-comp1ex-but-cut3.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
-  "at": "2026-12-07T08:00:55+03:00"
- },
- {
   "link": "tg://proxy?server=super-hero-iran.ir.mausjakaqd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
   "at": "2026-12-07T09:00:53+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=tajer.lavest.info&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
   "at": "2026-12-07T15:00:58+03:00"
+ },
+ {
+  "link": "tg://proxy?server=kagato24.mosswren.vip&port=443&secret=eecd7b5204a28b47f7cc34c673574336086b616761746f32342e6d6f73737772656e2e766970",
+  "at": "2026-12-07T16:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=185.166.214.158&port=8443&secret=ee7df267fe48b21537dd516ef91256edf67777772e6170706c652e636f6d",
+  "at": "2026-12-07T16:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=toga43.sorrelbay.xyz&port=8443&secret=eef17c22a56cac8bd46d12b91f8f9e102f62726f777365722e79616e6465782e7275",
+  "at": "2026-12-07T16:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=eboulement.hierolatry.platinize.soapfish.southerner.filka.info&port=42223&secret=ee806f1e6b70f6a7c119c94ba66cee0a97647a656e2e7275",
+  "at": "2026-12-07T16:00:59+03:00"
  }
 ]
