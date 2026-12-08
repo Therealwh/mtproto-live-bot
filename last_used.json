@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=lelo74.kelpmoor.xyz&port=443&secret=eee38448c7e07ec8d42dfb2ca4d668b79062726f777365722e79616e6465782e7275",
-  "at": "2026-12-08T00:01:02+03:00"
- },
- {
-  "link": "tg://proxy?server=quill.heronglade.space&port=8443&secret=ee69ddd419c3b2269c2959013a2265f734706574726f766963682e7275",
-  "at": "2026-12-08T00:01:02+03:00"
- },
- {
-  "link": "tg://proxy?server=static.b-telega.shop&port=443&secret=eec9f4da3fdfbfccdb13cd63d487b4804273746f72652e737465616d706f77657265642e636f6d",
-  "at": "2026-12-08T00:01:02+03:00"
- },
- {
-  "link": "tg://proxy?server=au.telechatgram.in&port=8443&secret=ee93347c71bba50740c51ae7052ed6b9e3636c6f7564666c6172652e636f6d",
-  "at": "2026-12-08T00:01:02+03:00"
- },
- {
   "link": "tg://proxy?server=vivi73.sorrelbay.xyz&port=443&secret=ee2d41dffff1a709fab3857583bca0c360617669746f2e7275",
   "at": "2026-12-08T01:00:57+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=nepo38.tidelark.cc&port=443&secret=ee6ce7aa9636179a5f67366aaab4702a266e65706f33382e746964656c61726b2e6363",
   "at": "2026-12-08T07:00:53+03:00"
+ },
+ {
+  "link": "tg://proxy?server=217.60.25.75&port=443&secret=eeb6453d82f8d6698e666a7f798601961263646e342e7374617469632d63646e2e6e6574",
+  "at": "2026-12-08T08:00:58+03:00"
+ },
+ {
+  "link": "tg://proxy?server=45.192.192.130&port=5559&secret=eef86321c944d5de54438a8b027e1e5707617a7572652e6d6963726f736f66742e636f6d",
+  "at": "2026-12-08T08:00:58+03:00"
+ },
+ {
+  "link": "tg://proxy?server=dezo23.foxglade.xyz&port=443&secret=ee899032aa75159cc1d735f15e7a0e3a6e64657a6f32332e666f78676c6164652e78797a",
+  "at": "2026-12-08T08:00:58+03:00"
+ },
+ {
+  "link": "tg://proxy?server=m4in-fr4mes-are-comp1ex-but-cut3.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
+  "at": "2026-12-08T08:00:58+03:00"
  }
 ]
