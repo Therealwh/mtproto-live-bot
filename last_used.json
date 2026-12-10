@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=logapo72.kelpmoor.xyz&port=443&secret=ee2ad112aa3c927eb2ebec44fd1733cc496f7a6f6e2e7275",
-  "at": "2026-12-10T17:01:01+03:00"
- },
- {
-  "link": "tg://proxy?server=ultra.telehelp.top&port=443&secret=ee1d36cba6cc6ae2eb779806189b95efb864726976652e676f6f676c652e636f6d",
-  "at": "2026-12-10T17:01:01+03:00"
- },
- {
-  "link": "tg://proxy?server=lene36.kelpmoor.xyz&port=8443&secret=ee8a22a2efc31d03cfe33e7dc2abb809db6f7a6f6e2e7275",
-  "at": "2026-12-10T17:01:01+03:00"
- },
- {
-  "link": "tg://proxy?server=dedicated.love-internet.xyz&port=4515&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d",
-  "at": "2026-12-10T17:01:01+03:00"
- },
- {
   "link": "tg://proxy?server=79.137.196.223&port=1443&secret=eeee52288a1c9bf20ef3423488f8418c3f087777772e636c6f7564666c6172652e636f6d",
   "at": "2026-12-10T18:01:02+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=ist.proxynet.one&port=443&secret=ee1ae5f1fdc1a545921ce6f128f5d23c726973742e70726f78796e65742e6f6e65",
   "at": "2026-12-11T00:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=iris.heronglade.space&port=8443&secret=ee6fadbef58a18996e50991bf44461d55f706574726f766963682e7275",
+  "at": "2026-12-11T01:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=y0u-found-a-way-ou7-of-gorphosts-lockd0wn.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
+  "at": "2026-12-11T01:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=87.58.149.247&port=443&secret=eeaaa7b0dbdfce2f2a3e7bc5563c900e297777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-11T01:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=net88.telehelp.top&port=443&secret=ee64d82259209aa26cf44e9883ccbc15d964726976652e676f6f676c652e636f6d",
+  "at": "2026-12-11T01:00:59+03:00"
  }
 ]
