@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=79.137.196.223&port=12443&secret=eebc63866dd7a052dbd741a691486a82127777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-12-10T16:01:12+03:00"
- },
- {
-  "link": "tg://proxy?server=nepo38.tidelark.cc&port=443&secret=ee6ce7aa9636179a5f67366aaab4702a266e65706f33382e746964656c61726b2e6363",
-  "at": "2026-12-10T16:01:12+03:00"
- },
- {
-  "link": "tg://proxy?server=tg24.telehelp.top&port=443&secret=ee42f62948d9f40557b61c2e8b41effed164726976652e676f6f676c652e636f6d",
-  "at": "2026-12-10T16:01:12+03:00"
- },
- {
-  "link": "tg://proxy?server=87.58.149.247&port=443&secret=eeaaa7b0dbdfce2f2a3e7bc5563c900e297777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-12-10T16:01:12+03:00"
- },
- {
   "link": "tg://proxy?server=logapo72.kelpmoor.xyz&port=443&secret=ee2ad112aa3c927eb2ebec44fd1733cc496f7a6f6e2e7275",
   "at": "2026-12-10T17:01:01+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=66.63.162.192&port=9443&secret=eeaf476670f9161514e051899e390297aa7777772e636c6f7564666c6172652e636f6d",
   "at": "2026-12-10T23:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=permiiium.lavazemi2.co.uk&port=2096&secret=ee1603010200010001fc030386e24c3add7777772e7961686f6f2e636f6d",
+  "at": "2026-12-11T00:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=201.79.136.110&port=443&secret=eeeb8cd153b40903f81f32e663ecb082e87777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-11T00:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=levika43.fernlark.xyz&port=443&secret=eea02849a55daccdc7f7a05691b7ef7cd16c6576696b6134332e6665726e6c61726b2e78797a",
+  "at": "2026-12-11T00:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=ist.proxynet.one&port=443&secret=ee1ae5f1fdc1a545921ce6f128f5d23c726973742e70726f78796e65742e6f6e65",
+  "at": "2026-12-11T00:00:57+03:00"
  }
 ]
