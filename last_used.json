@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=naturalistic.receptacle.sternutator.teleseryetvreplay.com&port=443&secret=eeb66c9ff483d807e9f811a41f31dd0b59647a656e2e7275",
-  "at": "2026-12-11T02:00:57+03:00"
- },
- {
-  "link": "tg://proxy?server=45.192.242.76&port=8443&secret=ee9041deaf12f1095c9459fb67282bfdbc7777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-12-11T02:00:57+03:00"
- },
- {
-  "link": "tg://proxy?server=gade59.kelpmoor.xyz&port=443&secret=eef17c22a56cac8bd46d12b91f8f9e102f6f7a6f6e2e7275",
-  "at": "2026-12-11T02:00:57+03:00"
- },
- {
-  "link": "tg://proxy?server=pk1.kobonatak.com&port=443&secret=ee884309eb0f71fc4f8ccdc2fa9cd5154b706b312e6b6f626f6e6174616b2e636f6d",
-  "at": "2026-12-11T02:00:57+03:00"
- },
- {
   "link": "tg://proxy?server=grovewillow.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9467726f766577696c6c6f772e76656c76657477696e646f772e6363",
   "at": "2026-12-11T03:01:01+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=nectar.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946e65637461722e76656c76657477696e646f772e6363",
   "at": "2026-12-11T09:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=vinyga35.quillmarsh.xyz&port=8443&secret=ee66209693c31923590235bff3baec4bc164726976652e676f6f676c652e636f6d",
+  "at": "2026-12-11T10:01:00+03:00"
+ },
+ {
+  "link": "tg://proxy?server=neka57.mossharbor.xyz&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6e656b6135372e6d6f7373686172626f722e78797a",
+  "at": "2026-12-11T10:01:00+03:00"
+ },
+ {
+  "link": "tg://proxy?server=178.104.89.21&port=443&secret=eed88db99ee3721f0fcb40a4ff63b5cd28646967696b616c612e636f6d",
+  "at": "2026-12-11T10:01:00+03:00"
+ },
+ {
+  "link": "tg://proxy?server=ext.telehelp.top&port=443&secret=eeee6346afab025548078bd2a057243f0f64726976652e676f6f676c652e636f6d",
+  "at": "2026-12-11T10:01:00+03:00"
  }
 ]
