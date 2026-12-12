@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=jasminespark.kelpmoor.xyz&port=443&secret=eea6765d2e85cb4496f4e0fd16b26b94c4706574726f766963682e7275",
-  "at": "2026-12-12T11:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=67.159.52.118&port=443&secret=eea4fe5aa1555a2a037da9a96bb22f1e847777772e676f6f676c652e636f6d",
-  "at": "2026-12-12T11:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=beacon.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d",
-  "at": "2026-12-12T11:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=fooori.khavarmione.dpdns.org&port=443&secret=eecd545ac34f57a7407900fc9a8591f11b7777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-12-12T11:00:56+03:00"
- },
- {
   "link": "tg://proxy?server=strait-of-hormuz.ir.jursdheks.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e697374617469632e666172616b61762e636f6d",
   "at": "2026-12-12T12:00:55+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=pearl.sorrelbay.xyz&port=8443&secret=ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275",
   "at": "2026-12-12T18:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=flintlark.heronglade.space&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275",
+  "at": "2026-12-12T19:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=rain.sorrelbay.xyz&port=443&secret=eeabbf933a938f8daa01aa18c13178fef97261696e2e736f7272656c6261792e78797a",
+  "at": "2026-12-12T19:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=87.58.149.247&port=443&secret=eeaaa7b0dbdfce2f2a3e7bc5563c900e297777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-12T19:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=46.62.132.241&port=443&secret=eeae762d0e4d199c7a7085525d37e230c97777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-12T19:00:54+03:00"
  }
 ]
