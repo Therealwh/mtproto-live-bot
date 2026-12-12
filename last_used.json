@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=gram.proxynet.tech&port=443&secret=ee46a30f9e2a6c81ba8466e5055d3d497a64726976652e676f6f676c652e636f6d",
-  "at": "2026-12-12T03:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=planet.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d",
-  "at": "2026-12-12T03:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=solar.heronglade.space&port=443&secret=ee4b20619b99880640b45f275c18e20555706574726f766963682e7275",
-  "at": "2026-12-12T03:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=tulip.kelpmoor.xyz&port=8443&secret=ee06300ec097115ce916c4bb9a148a3955706574726f766963682e7275",
-  "at": "2026-12-12T03:00:58+03:00"
- },
- {
   "link": "tg://proxy?server=103.190.233.20&port=443&secret=ee00000000000000000000000000000000636c6f7564666c6172652e636f6d",
   "at": "2026-12-12T04:01:06+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=super.alotaxi.info&port=4515&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e6d61782e7275",
   "at": "2026-12-12T10:01:03+03:00"
+ },
+ {
+  "link": "tg://proxy?server=jasminespark.kelpmoor.xyz&port=443&secret=eea6765d2e85cb4496f4e0fd16b26b94c4706574726f766963682e7275",
+  "at": "2026-12-12T11:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=67.159.52.118&port=443&secret=eea4fe5aa1555a2a037da9a96bb22f1e847777772e676f6f676c652e636f6d",
+  "at": "2026-12-12T11:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=beacon.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d",
+  "at": "2026-12-12T11:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=fooori.khavarmione.dpdns.org&port=443&secret=eecd545ac34f57a7407900fc9a8591f11b7777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-12T11:00:56+03:00"
  }
 ]
