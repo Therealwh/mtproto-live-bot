@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=87.248.129.195&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
-  "at": "2026-12-13T16:00:54+03:00"
- },
- {
-  "link": "tg://proxy?server=he.18.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d",
-  "at": "2026-12-13T16:00:54+03:00"
- },
- {
-  "link": "tg://proxy?server=reed.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94726565642e7061706572746561706f742e636f6d",
-  "at": "2026-12-13T16:00:54+03:00"
- },
- {
-  "link": "tg://proxy?server=tomi60.ashwren.xyz&port=443&secret=ee8a22a2efc31d03cfe33e7dc2abb809db6f7a6f6e2e7275",
-  "at": "2026-12-13T16:00:54+03:00"
- },
- {
   "link": "tg://proxy?server=irancell-mci.ir.gybshdjls.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
   "at": "2026-12-13T17:00:54+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=nyne50.sorrelbay.xyz&port=443&secret=ee302cabde68f0b8c57ca48b73072cd276786170692e6f7a6f6e2e7275",
   "at": "2026-12-13T23:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=anchor.heronglade.space&port=8443&secret=ee6dfbca19c79d8962f0357e47140cdbdc706574726f766963682e7275",
+  "at": "2026-12-14T00:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=45.67.217.181&port=443&secret=ee3b9d9072bf6fde24084b8f73fc2a13c97777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-14T00:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=rdp.nl.2.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d",
+  "at": "2026-12-14T00:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=divorcee.hutting.spaceless.pinoywebtv.com&port=443&secret=ee7d0765d3f7b468ebbbc89bed8a471ff6647a656e2e7275",
+  "at": "2026-12-14T00:00:54+03:00"
  }
 ]
