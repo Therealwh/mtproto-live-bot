@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=tg.danvork.su&port=443&secret=ee91c2a0aabb2de7154e28b743607b92b074672e64616e766f726b2e7375",
-  "at": "2026-12-12T21:00:55+03:00"
- },
- {
-  "link": "tg://proxy?server=orchid.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f72636869642e76656c76657477696e646f772e6363",
-  "at": "2026-12-12T21:00:55+03:00"
- },
- {
-  "link": "tg://proxy?server=ponyny28.tidelark.cc&port=443&secret=eea02849a55daccdc7f7a05691b7ef7cd1706f6e796e7932382e746964656c61726b2e6363",
-  "at": "2026-12-12T21:00:55+03:00"
- },
- {
-  "link": "tg://proxy?server=66.63.162.192&port=9443&secret=eeaf476670f9161514e051899e390297aa7777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-12-12T21:00:55+03:00"
- },
- {
   "link": "tg://proxy?server=toleka79.mosswren.vip&port=443&secret=ee6ce7aa9636179a5f67366aaab4702a26746f6c656b6137392e6d6f73737772656e2e766970",
   "at": "2026-12-12T22:00:57+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=www.hamrahe-man.ir-gq.sts.com.azeqagk-mjfaa.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
   "at": "2026-12-13T04:00:51+03:00"
+ },
+ {
+  "link": "tg://proxy?server=azure.kelpmoor.xyz&port=443&secret=eee2c5518fbe2912afd486461741874a54617a7572652e6b656c706d6f6f722e78797a",
+  "at": "2026-12-13T05:00:53+03:00"
+ },
+ {
+  "link": "tg://proxy?server=citrus.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946369747275732e76656c76657477696e646f772e6363",
+  "at": "2026-12-13T05:00:53+03:00"
+ },
+ {
+  "link": "tg://proxy?server=156.229.164.62&port=5202&secret=ee6ca8e315abf7fb512ec858e61679a9e8617a7572652e6d6963726f736f66742e636f6d",
+  "at": "2026-12-13T05:00:53+03:00"
+ },
+ {
+  "link": "tg://proxy?server=linensierra.heronglade.space&port=8443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d706574726f766963682e7275",
+  "at": "2026-12-13T05:00:53+03:00"
  }
 ]
