@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=54.93.154.243&port=443&secret=eea960c627c9977dcc34bf38a92785a1d97777772e6177732e636f6d",
-  "at": "2026-12-13T13:00:53+03:00"
- },
- {
-  "link": "tg://proxy?server=ottercedar.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f7474657263656461722e76656c76657477696e646f772e6363",
-  "at": "2026-12-13T13:00:53+03:00"
- },
- {
-  "link": "tg://proxy?server=toka21.mosswren.vip&port=443&secret=ee9267d78681726d5ff1bf826b750ba4ba746f6b6132312e6d6f73737772656e2e766970",
-  "at": "2026-12-13T13:00:53+03:00"
- },
- {
-  "link": "tg://proxy?server=milo44.mosswren.vip&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6d696c6f34342e6d6f73737772656e2e766970",
-  "at": "2026-12-13T13:00:53+03:00"
- },
- {
   "link": "tg://proxy?server=nectar.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946e65637461722e7061706572746561706f742e636f6d",
   "at": "2026-12-13T14:00:56+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=always.for.you.ir.mausjakaqd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
   "at": "2026-12-13T20:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=rightel.ir-mci.ir-irancell.ir.the-nice-mtproto.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e697374617469632e666172616b61762e636f6d",
+  "at": "2026-12-13T21:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=derile40.mossharbor.xyz&port=8443&secret=ee34fc0a2b54d93b1e88de37d5a16a6d31706574726f766963682e7275",
+  "at": "2026-12-13T21:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=193.163.203.247&port=443&secret=eeedc92b816769e7ca95e42be4ae45eac53139332e31",
+  "at": "2026-12-13T21:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=opal.baysolar.click&port=443&secret=ee35b77f4185bde986b7b7eb06888207b66f70616c2e626179736f6c61722e636c69636b",
+  "at": "2026-12-13T21:00:56+03:00"
  }
 ]
