@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=delene17.saltfern.xyz&port=8443&secret=ee79bb85ccf314a2ae99d362e84ed3104a64726976652e676f6f676c652e636f6d",
-  "at": "2026-12-14T21:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=over.telehelp.top&port=443&secret=ee878e7aac944cd93088afc502214a1f7b6f7665722e74656c6568656c702e746f70",
-  "at": "2026-12-14T21:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=believe-gravity.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
-  "at": "2026-12-14T21:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=skill-issue.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
-  "at": "2026-12-14T21:00:58+03:00"
- },
- {
   "link": "tg://proxy?server=envoy1-tel.tunnelwizard.net&port=443&secret=ee5a59edb6abaa45497b2396a03195c111646172746e6f64652e636f6d",
   "at": "2026-12-14T22:00:58+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=orbit.ashwren.xyz&port=8443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac6f7a6f6e2e7275",
   "at": "2026-12-15T04:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=pocketbook.portolano.valor.teleseryeshd.com&port=443&secret=ee6e95744ae3d5871dda8579210dace144647a656e2e7275",
+  "at": "2026-12-15T05:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=linen.ashwren.xyz&port=443&secret=ee6fcf868535df2309ee2f6ea5a6563ef96f7a6f6e2e7275",
+  "at": "2026-12-15T05:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=poneny87.sorrelbay.xyz&port=8443&secret=eed9f17e3daed2eba291d36ea30d9aded8786170692e6f7a6f6e2e7275",
+  "at": "2026-12-15T05:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=pearl.sorrelbay.xyz&port=8443&secret=ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275",
+  "at": "2026-12-15T05:01:01+03:00"
  }
 ]
