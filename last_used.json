@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=azure.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94617a7572652e7061706572746561706f742e636f6d",
-  "at": "2026-12-16T09:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=focus-ultimate.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
-  "at": "2026-12-16T09:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=amber.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275",
-  "at": "2026-12-16T09:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=kalene97.fernlark.xyz&port=8443&secret=eea02849a55daccdc7f7a05691b7ef7cd164726976652e676f6f676c652e636f6d",
-  "at": "2026-12-16T09:00:56+03:00"
- },
- {
   "link": "tg://proxy?server=rivisu64.tidelark.cc&port=443&secret=ee214011ba04108a7b1836df3a5e918b3b72697669737536342e746964656c61726b2e6363",
   "at": "2026-12-16T10:00:57+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=anchorpolar.brenktech.com&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c616e63686f72706f6c61722e6272656e6b746563682e636f6d",
   "at": "2026-12-16T17:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=migato73.foxglade.xyz&port=443&secret=eea4a5485d284eb7d8f22ce0fa98c199c9786170692e6f7a6f6e2e7275",
+  "at": "2026-12-16T18:01:07+03:00"
+ },
+ {
+  "link": "tg://proxy?server=marble.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946d6172626c652e7061706572746561706f742e636f6d",
+  "at": "2026-12-16T18:01:07+03:00"
+ },
+ {
+  "link": "tg://proxy?server=srv.proxynet.one&port=443&secret=eedbe627c45a5bc6df8af05e0bb6c339e37372762e70726f78796e65742e6f6e65",
+  "at": "2026-12-16T18:01:07+03:00"
+ },
+ {
+  "link": "tg://proxy?server=shared2.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275",
+  "at": "2026-12-16T18:01:07+03:00"
  }
 ]
