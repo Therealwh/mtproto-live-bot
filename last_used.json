@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=zenith.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275",
-  "at": "2026-12-16T19:01:00+03:00"
- },
- {
-  "link": "tg://proxy?server=breeze.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94627265657a652e7061706572746561706f742e636f6d",
-  "at": "2026-12-16T19:01:00+03:00"
- },
- {
-  "link": "tg://proxy?server=nx3.proxynet.one&port=443&secret=eedf536a83ac28d230a6048e635fc599446e78332e70726f78796e65742e6f6e65",
-  "at": "2026-12-16T19:01:00+03:00"
- },
- {
-  "link": "tg://proxy?server=mint.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275",
-  "at": "2026-12-16T19:01:00+03:00"
- },
- {
   "link": "tg://proxy?server=akenai.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
   "at": "2026-12-16T20:01:00+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=opalhorizon.sorrelbay.xyz&port=443&secret=ee1bcb773581c1dda3ea34dea0705ac20b6f7a6f6e2e7275",
   "at": "2026-12-17T02:01:06+03:00"
+ },
+ {
+  "link": "tg://proxy?server=ramane52.mosswren.vip&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd2072616d616e6535322e6d6f73737772656e2e766970",
+  "at": "2026-12-17T03:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=manginess.northwestern.pimple.teleseryestv.com&port=443&secret=eec6d0feff492259e8e6b8e2bd223b63b0647a656e2e7275",
+  "at": "2026-12-17T03:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=sky.heronglade.space&port=8443&secret=ee6fadbef58a18996e50991bf44461d55f786170692e6f7a6f6e2e7275",
+  "at": "2026-12-17T03:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=malopo59.ashwren.xyz&port=443&secret=ee7f5e771494e85b136c03fd8ed176b77b62726f777365722e79616e6465782e7275",
+  "at": "2026-12-17T03:00:59+03:00"
  }
 ]
