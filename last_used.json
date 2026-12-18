@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=156.229.160.116&port=5203&secret=eea09f796ed6891c5b7afb9d9019e9a350617a7572652e6d6963726f736f66742e636f6d",
-  "at": "2026-12-18T03:01:21+03:00"
- },
- {
-  "link": "tg://proxy?server=intercom.mope.stoppage.teleseryestv.com&port=443&secret=eee9b3d6538064741ec64e9611e309065a647a656e2e7275",
-  "at": "2026-12-18T03:01:21+03:00"
- },
- {
-  "link": "tg://proxy?server=66.63.162.192&port=9443&secret=eeaf476670f9161514e051899e390297aa7777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-12-18T03:01:21+03:00"
- },
- {
-  "link": "tg://proxy?server=mimizo19.tidelark.cc&port=443&secret=ee6ce7aa9636179a5f67366aaab4702a266d696d697a6f31392e746964656c61726b2e6363",
-  "at": "2026-12-18T03:01:21+03:00"
- },
- {
   "link": "tg://proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
   "at": "2026-12-18T04:01:13+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
   "at": "2026-12-18T10:01:11+03:00"
+ },
+ {
+  "link": "tg://proxy?server=sky.heronglade.space&port=8443&secret=ee6fadbef58a18996e50991bf44461d55f786170692e6f7a6f6e2e7275",
+  "at": "2026-12-18T11:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=book.malavanann.co.uk&port=2096&secret=ee1603010200010001fc030386e24c3add7777772e7961686f6f2e636f6d",
+  "at": "2026-12-18T11:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=mossvalley.sorrelbay.xyz&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac6f7a6f6e2e7275",
+  "at": "2026-12-18T11:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=av.1.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d",
+  "at": "2026-12-18T11:00:56+03:00"
  }
 ]
