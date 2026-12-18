@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=rile85.mosswren.vip&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd2072696c6538352e6d6f73737772656e2e766970",
-  "at": "2026-12-18T06:00:52+03:00"
- },
- {
-  "link": "tg://proxy?server=193.23.212.114&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52786170692e6f7a6f6e2e7275",
-  "at": "2026-12-18T06:00:52+03:00"
- },
- {
-  "link": "tg://proxy?server=176.117.107.162&port=443&secret=eec53f93f72bfd26b85f9edbeb61f25b7e7777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-12-18T06:00:52+03:00"
- },
- {
-  "link": "tg://proxy?server=103.190.233.20&port=443&secret=ee00000000000000000000000000000000636c6f7564666c6172652e636f6d",
-  "at": "2026-12-18T06:00:52+03:00"
- },
- {
   "link": "tg://proxy?server=he.18.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d",
   "at": "2026-12-18T07:01:13+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=mint.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f79616e6465782e7275",
   "at": "2026-12-18T13:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=all-download-best.ir.bcsadwtgd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e697374617469632e666172616b61762e636f6d",
+  "at": "2026-12-18T14:01:00+03:00"
+ },
+ {
+  "link": "tg://proxy?server=bolt.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d",
+  "at": "2026-12-18T14:01:00+03:00"
+ },
+ {
+  "link": "tg://proxy?server=super-hero-iran.ir.mausjakaqd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
+  "at": "2026-12-18T14:01:00+03:00"
+ },
+ {
+  "link": "tg://proxy?server=violet.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f77696e6b2e7275",
+  "at": "2026-12-18T14:01:00+03:00"
  }
 ]
