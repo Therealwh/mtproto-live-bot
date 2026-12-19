@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b340ef99877570727a796d68702e79617374617469632e6e6574",
-  "at": "2026-12-19T14:01:10+03:00"
- },
- {
-  "link": "tg://proxy?server=37.114.37.93&port=443&secret=ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d",
-  "at": "2026-12-19T14:01:10+03:00"
- },
- {
-  "link": "tg://proxy?server=box.talebi.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
-  "at": "2026-12-19T14:01:10+03:00"
- },
- {
-  "link": "tg://proxy?server=we.are.iran.ir.abcyrajslklhga.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
-  "at": "2026-12-19T14:01:10+03:00"
- },
- {
   "link": "tg://proxy?server=srv-anviee.iriririririririr.shop&port=443&secret=ee4983ba462c49fe3e6d4a9c1b17f7b2e9646c2e676f6f676c652e636f6d",
   "at": "2026-12-19T15:00:56+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=rightel.ir-mci.ir-irancell.ir.the-nice-mtproto.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e697374617469632e666172616b61762e636f6d",
   "at": "2026-12-19T21:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=echo.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f646e732d73686f702e7275",
+  "at": "2026-12-19T22:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=mt.wexproxy.com&port=8443&secret=ee426fd6b96aaad73409bacd2b4653be47636c6f7564666c6172652e636f6d",
+  "at": "2026-12-19T22:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465",
+  "at": "2026-12-19T22:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=became.dissenter.houseless.observed.reminiscent.ugara.net&port=18384&secret=ee6d51b6b69a15c40867d5c588bfd0a96b647a656e2e7275",
+  "at": "2026-12-19T22:01:01+03:00"
  }
 ]
