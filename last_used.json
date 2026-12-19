@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=he.de-fa.1.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d",
-  "at": "2026-12-19T00:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=connect.0xl1r.cfd&port=853&secret=eea1f31ce5039ccb8331e906d5ab00a31777622e7275",
-  "at": "2026-12-19T00:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=38.173.252.136&port=443&secret=ee287b474ca46299cf0dce2cff069564887777772e69626d2e636f6d",
-  "at": "2026-12-19T00:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=as.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b",
-  "at": "2026-12-19T00:00:56+03:00"
- },
- {
   "link": "tg://proxy?server=summit.tealbriar.xyz&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b3570756c6b6f766f616972706f72742e7275",
   "at": "2026-12-19T01:00:54+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=believe-gravity.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
   "at": "2026-12-19T07:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=stand-for-iran.ir.mausjakaqd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
+  "at": "2026-12-19T08:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343",
+  "at": "2026-12-19T08:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=mtp.webvirt.cloud&port=443&secret=ee938dd87467bc49301de2e9765cf20f4374656c2e776562766972742e636c6f7564",
+  "at": "2026-12-19T08:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=planet.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f70756c6b6f766f616972706f72742e7275",
+  "at": "2026-12-19T08:00:56+03:00"
  }
 ]
