@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=rocket.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f70756c6b6f766f616972706f72742e7275",
-  "at": "2026-12-19T10:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65",
-  "at": "2026-12-19T10:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=1.fixprice.online&port=443&secret=eecaab8aa7d969dbdb8a28fd187e52e26c312e66697870726963652e6f6e6c696e65",
-  "at": "2026-12-19T10:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
-  "at": "2026-12-19T10:00:58+03:00"
- },
- {
   "link": "tg://proxy?server=87.248.129.201&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
   "at": "2026-12-19T11:00:55+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=rdp.nl.2.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d",
   "at": "2026-12-19T17:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=he.67.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d",
+  "at": "2026-12-19T18:01:07+03:00"
+ },
+ {
+  "link": "tg://proxy?server=turbo-jet.balestic.ir.ghsisncbv.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
+  "at": "2026-12-19T18:01:07+03:00"
+ },
+ {
+  "link": "tg://proxy?server=intercom.mope.stoppage.teleseryestv.com&port=443&secret=eee9b3d6538064741ec64e9611e309065a647a656e2e7275",
+  "at": "2026-12-19T18:01:07+03:00"
+ },
+ {
+  "link": "tg://proxy?server=roy.gamerha.co.uk&port=23&secret=eed0d6e111bada5511fcce9584deadbeef61636d2e6f7267",
+  "at": "2026-12-19T18:01:07+03:00"
  }
 ]
