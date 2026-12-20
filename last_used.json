@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=cdncoast.com&port=443&secret=eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275",
-  "at": "2026-12-19T23:00:55+03:00"
- },
- {
-  "link": "tg://proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343",
-  "at": "2026-12-19T23:00:55+03:00"
- },
- {
-  "link": "tg://proxy?server=iris.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f79616e6465782e7275",
-  "at": "2026-12-19T23:00:55+03:00"
- },
- {
-  "link": "tg://proxy?server=shadow.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d",
-  "at": "2026-12-19T23:00:55+03:00"
- },
- {
   "link": "tg://proxy?server=irancell-mci.ir.gybshdjls.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
   "at": "2026-12-20T00:00:56+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=79.137.196.223&port=7443&secret=eeeeb30662ee79541fb143515ad872d2e9dd7777772e636c6f7564666c6172652e636f6d",
   "at": "2026-12-20T07:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=gade59.kelpmoor.xyz&port=443&secret=eef17c22a56cac8bd46d12b91f8f9e102f6f7a6f6e2e7275",
+  "at": "2026-12-20T08:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=unlimited.maxvpn.me&port=443&secret=eee613e5ad5a715b314a795b63ef63c0467777772e6d6963726f736f66742e636f6d",
+  "at": "2026-12-20T08:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=suka90.mossharbor.xyz&port=443&secret=ee33e69fd218748e738b564b82cabecf47786170692e6f7a6f6e2e7275",
+  "at": "2026-12-20T08:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=skill-issue.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
+  "at": "2026-12-20T08:00:57+03:00"
  }
 ]
