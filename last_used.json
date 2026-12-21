@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=zovira85.mosswren.vip&port=443&secret=ee899032aa75159cc1d735f15e7a0e3a6e7a6f7669726138352e6d6f73737772656e2e766970",
-  "at": "2026-12-21T09:00:59+03:00"
- },
- {
-  "link": "tg://proxy?server=demaga57.tidelark.cc&port=443&secret=ee9267d78681726d5ff1bf826b750ba4ba64656d61676135372e746964656c61726b2e6363",
-  "at": "2026-12-21T09:00:59+03:00"
- },
- {
-  "link": "tg://proxy?server=185.166.214.158&port=8443&secret=ee7df267fe48b21537dd516ef91256edf67777772e6170706c652e636f6d",
-  "at": "2026-12-21T09:00:59+03:00"
- },
- {
-  "link": "tg://proxy?server=sulone58.tidelark.cc&port=443&secret=ee24c8636b7e946779a023ee708370719b73756c6f6e6535382e746964656c61726b2e6363",
-  "at": "2026-12-21T09:00:59+03:00"
- },
- {
   "link": "tg://proxy?server=b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de622d74656c6567612e73686f70",
   "at": "2026-12-21T10:01:03+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=media.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b",
   "at": "2026-12-21T16:01:02+03:00"
+ },
+ {
+  "link": "tg://proxy?server=18.203.83.89&port=49006&secret=ee71930045b72061b0f735dd53cffa23637777772e706c61792e676f6f676c652e636f6d",
+  "at": "2026-12-21T17:01:11+03:00"
+ },
+ {
+  "link": "tg://proxy?server=lotoka28.copperwren.click&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6c6f746f6b6132382e636f707065727772656e2e636c69636b",
+  "at": "2026-12-21T17:01:11+03:00"
+ },
+ {
+  "link": "tg://proxy?server=iranian-cheetah.ir.the-nice-mtproto.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
+  "at": "2026-12-21T17:01:11+03:00"
+ },
+ {
+  "link": "tg://proxy?server=cover-acid.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
+  "at": "2026-12-21T17:01:11+03:00"
  }
 ]
