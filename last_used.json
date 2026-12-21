@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=day-and-night.ir.gybshdjls.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
-  "at": "2026-12-20T21:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=topaz.kelpmoor.xyz&port=8443&secret=eef5ee6a178ac47a38df0cf8dbb619d5f46f7a6f6e2e7275",
-  "at": "2026-12-20T21:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=79.137.196.223&port=443&secret=eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-12-20T21:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=212.147.241.136&port=443&secret=eeed0542373d8297f689458ff7dd1a4ba87777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-12-20T21:00:56+03:00"
- },
- {
   "link": "tg://proxy?server=darkdept.store&port=8443&secret=ee4cdc677c2048afa846136f4a70c05e827777772e6461726b646570742e73746f7265",
   "at": "2026-12-20T22:00:56+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=79.137.196.223&port=18443&secret=eefd7ec32323aa5b4fc5cdd6b7dd28836a7777772e636c6f7564666c6172652e636f6d",
   "at": "2026-12-21T04:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=srv-kjdijk.mtshop.xyz&port=443&secret=eeb9d579bc666455233dbdcf8bd44d9252646c2e676f6f676c652e636f6d",
+  "at": "2026-12-21T05:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=80.47.31.106&port=443&secret=ee69e899d89ec68e220ca177557322b27f63686565736563726166742e6f6e6c696e65",
+  "at": "2026-12-21T05:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=217.28.130.54&port=8443&secret=ee5d7ca45e8a114f2ab9a5322eb65027e87777772e74616f7374616e642e636f6d",
+  "at": "2026-12-21T05:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=176.117.107.152&port=443&secret=ee9a205e18fce3b5211ff3e467fe0a53ac7777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-21T05:00:55+03:00"
  }
 ]
