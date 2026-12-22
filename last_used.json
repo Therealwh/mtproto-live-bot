@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=karma.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f6b6f6d6d657273616e742e7275",
-  "at": "2026-12-22T04:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665",
-  "at": "2026-12-22T04:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=31.77.138.188&port=443&secret=ee980ee0d4b2127251ac810ac0c99d808a72752d63646e2d63616368652e636f6d",
-  "at": "2026-12-22T04:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=beacon.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f7269612e7275",
-  "at": "2026-12-22T04:00:58+03:00"
- },
- {
   "link": "tg://proxy?server=strait-of-hormuz.ir.jursdheks.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e697374617469632e666172616b61762e636f6d",
   "at": "2026-12-22T05:01:02+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=new-air-blue-gq.ir.jetish.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
   "at": "2026-12-22T11:00:58+03:00"
+ },
+ {
+  "link": "tg://proxy?server=tg1.chadvpn.shop&port=853&secret=ee9640d98ca01722207589559f2a82a4967467312e6368616476706e2e73686f70",
+  "at": "2026-12-22T12:01:02+03:00"
+ },
+ {
+  "link": "tg://proxy?server=rdp.nl.2.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d",
+  "at": "2026-12-22T12:01:02+03:00"
+ },
+ {
+  "link": "tg://proxy?server=ivory.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f317072696d652e7275",
+  "at": "2026-12-22T12:01:02+03:00"
+ },
+ {
+  "link": "tg://proxy?server=no-problem.ir.aojsnqzcdsc.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
+  "at": "2026-12-22T12:01:02+03:00"
  }
 ]
