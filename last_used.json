@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=echo.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f646e732d73686f702e7275",
-  "at": "2026-12-22T11:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=edge.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
-  "at": "2026-12-22T11:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=quasar.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f77696e6b2e7275",
-  "at": "2026-12-22T11:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=new-air-blue-gq.ir.jetish.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
-  "at": "2026-12-22T11:00:58+03:00"
- },
- {
   "link": "tg://proxy?server=tg1.chadvpn.shop&port=853&secret=ee9640d98ca01722207589559f2a82a4967467312e6368616476706e2e73686f70",
   "at": "2026-12-22T12:01:02+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=srv-rjkgrv.smbiran.shop&port=443&secret=ee514b004bb429ea87efcf809f1f4cd02a646c2e676f6f676c652e636f6d",
   "at": "2026-12-22T20:01:10+03:00"
+ },
+ {
+  "link": "tg://proxy?server=pine.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f647a656e2e7275",
+  "at": "2026-12-22T21:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=79.137.196.223&port=14443&secret=ee9e28cf588967add684c5e759fea036d47777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-22T21:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=51.158.213.119&port=443&secret=ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d",
+  "at": "2026-12-22T21:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=blackmail.phonetic.straight-off.teleseryeme.com&port=443&secret=ee25d6983997d17414270bfe7e7714f4f8647a656e2e7275",
+  "at": "2026-12-22T21:00:57+03:00"
  }
 ]
