@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=146.103.41.211&port=443&secret=ee89b909cdd8c084a1c43921dc9ee18986636c6f7564666c6172652e636f6d",
-  "at": "2026-12-23T08:00:59+03:00"
- },
- {
-  "link": "tg://proxy?server=166.0.28.182&port=443&secret=ee91c2a0aabb2de7154e28b743607b92b074672e64616e766f726b2e7375",
-  "at": "2026-12-23T08:00:59+03:00"
- },
- {
-  "link": "tg://proxy?server=proxy1.mtproto.world&port=443&secret=eebaed438d54fe5055290134740fe38b467777772e6769746875622e636f6d",
-  "at": "2026-12-23T08:00:59+03:00"
- },
- {
-  "link": "tg://proxy?server=best.ir.agrescjarkahdgs.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e6961626364656667682e696a",
-  "at": "2026-12-23T08:00:59+03:00"
- },
- {
   "link": "tg://proxy?server=telegram.best.ir.heazshddd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
   "at": "2026-12-23T09:01:00+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=new-for-you.ir.hohoshshs.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
   "at": "2026-12-23T15:01:00+03:00"
+ },
+ {
+  "link": "tg://proxy?server=kurd.patrapramclick.xyz.ci&port=8443&secret=eea5d3358fe1565bb2e80c6d6a5197e5447777772e676f6f676c652e636f6d",
+  "at": "2026-12-23T16:00:58+03:00"
+ },
+ {
+  "link": "tg://proxy?server=zephyr.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f7269612e7275",
+  "at": "2026-12-23T16:00:58+03:00"
+ },
+ {
+  "link": "tg://proxy?server=free-vpn-maxvpn.maxvpn.me&port=2053&secret=eee613e5ad5a715b314a795b63ef63c0467777772e676f6f676c652e636f6d",
+  "at": "2026-12-23T16:00:58+03:00"
+ },
+ {
+  "link": "tg://proxy?server=should.be.wake.up.ir.yfdhjderkig.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
+  "at": "2026-12-23T16:00:58+03:00"
  }
 ]
