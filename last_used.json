@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=zabol.ir.khdhdjyfdjhy.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
-  "at": "2026-12-24T17:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=sejil.ir.pqrtgdscin.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
-  "at": "2026-12-24T17:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=213.165.53.205&port=443&secret=ee53bbb5eadd2ef94a2d871c1f89be3a0a63646e332e7374617469632d63646e2e6e6574",
-  "at": "2026-12-24T17:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=reef.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f317072696d652e7275",
-  "at": "2026-12-24T17:00:58+03:00"
- },
- {
   "link": "tg://proxy?server=191.44.90.214&port=443&secret=ee0a3c55c05f348a0fc2c17b373f9a9157786170692e6f7a6f6e2e7275",
   "at": "2026-12-24T18:01:01+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343",
   "at": "2026-12-25T00:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=152.175.65.20&port=20363&secret=eed6724e6c5da8dfce3e3e99d99b635866617a7572652e6d6963726f736f66742e636f6d",
+  "at": "2026-12-25T01:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=156.9.34.65&port=443&secret=eecaab8aa7d969dbdb8a28fd187e52e26c312e66697870726963652e6f6e6c696e65",
+  "at": "2026-12-25T01:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=delede54.sorrelbay.xyz&port=8443&secret=eefa048bc9fcc498244c3c7c8b2c2388d5786170692e6f7a6f6e2e7275",
+  "at": "2026-12-25T01:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=87.248.129.201&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
+  "at": "2026-12-25T01:00:55+03:00"
  }
 ]
