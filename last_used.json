@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=79.137.196.223&port=2053&secret=eeee1701dff011da0ee1313d584fc565187777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-12-25T09:00:57+03:00"
- },
- {
-  "link": "tg://proxy?server=m4in-fr4mes-are-comp1ex-but-cut3.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
-  "at": "2026-12-25T09:00:57+03:00"
- },
- {
-  "link": "tg://proxy?server=2.27.27.142&port=7443&secret=ee3b44975bd676eb61cf63fa6a92b81df568692e626573747375726665722e7370616365",
-  "at": "2026-12-25T09:00:57+03:00"
- },
- {
-  "link": "tg://proxy?server=blaze.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f6170692e766b2e636f6d",
-  "at": "2026-12-25T09:00:57+03:00"
- },
- {
   "link": "tg://proxy?server=akenai.tg&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
   "at": "2026-12-25T10:00:56+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=grin-idle.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
   "at": "2026-12-25T17:01:00+03:00"
+ },
+ {
+  "link": "tg://proxy?server=saturn.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f6b6f6d6d657273616e742e7275",
+  "at": "2026-12-25T18:01:10+03:00"
+ },
+ {
+  "link": "tg://proxy?server=kima.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65",
+  "at": "2026-12-25T18:01:10+03:00"
+ },
+ {
+  "link": "tg://proxy?server=eboulement.hierolatry.platinize.soapfish.southerner.filka.info&port=42223&secret=ee806f1e6b70f6a7c119c94ba66cee0a97647a656e2e7275",
+  "at": "2026-12-25T18:01:10+03:00"
+ },
+ {
+  "link": "tg://proxy?server=max.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d",
+  "at": "2026-12-25T18:01:10+03:00"
  }
 ]
