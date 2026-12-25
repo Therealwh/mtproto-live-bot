@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=217.28.130.54&port=8443&secret=ee5d7ca45e8a114f2ab9a5322eb65027e87777772e74616f7374616e642e636f6d",
-  "at": "2026-12-25T00:00:59+03:00"
- },
- {
-  "link": "tg://proxy?server=birch.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f70756c6b6f766f616972706f72742e7275",
-  "at": "2026-12-25T00:00:59+03:00"
- },
- {
-  "link": "tg://proxy?server=87.248.129.221&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
-  "at": "2026-12-25T00:00:59+03:00"
- },
- {
-  "link": "tg://proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343",
-  "at": "2026-12-25T00:00:59+03:00"
- },
- {
   "link": "tg://proxy?server=152.175.65.20&port=20363&secret=eed6724e6c5da8dfce3e3e99d99b635866617a7572652e6d6963726f736f66742e636f6d",
   "at": "2026-12-25T01:00:55+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=lavender.sorrelbay.xyz&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275",
   "at": "2026-12-25T07:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=rudmoain.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
+  "at": "2026-12-25T08:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
+  "at": "2026-12-25T08:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=n391810.tidalcache.com&port=443&secret=ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d",
+  "at": "2026-12-25T08:00:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=gany40.ashwren.xyz&port=8443&secret=ee302cabde68f0b8c57ca48b73072cd27662726f777365722e79616e6465782e7275",
+  "at": "2026-12-25T08:00:55+03:00"
  }
 ]
