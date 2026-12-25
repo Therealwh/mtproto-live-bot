@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=apollo.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f6170692e766b2e636f6d",
-  "at": "2026-12-25T03:01:00+03:00"
- },
- {
-  "link": "tg://proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363",
-  "at": "2026-12-25T03:01:00+03:00"
- },
- {
-  "link": "tg://proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
-  "at": "2026-12-25T03:01:00+03:00"
- },
- {
-  "link": "tg://proxy?server=79.137.196.223&port=443&secret=eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-12-25T03:01:00+03:00"
- },
- {
   "link": "tg://proxy?server=91.107.130.215&port=443&secret=eee3392db8a0fd2fe0b5ffac1bcfc15ca06662692d70616e656c2e636c6f636c6f75642e6376",
   "at": "2026-12-25T04:01:11+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=191.44.90.214&port=443&secret=ee0a3c55c05f348a0fc2c17b373f9a9157786170692e6f7a6f6e2e7275",
   "at": "2026-12-25T10:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=ykima.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b",
+  "at": "2026-12-25T11:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=dew.ashwren.xyz&port=443&secret=ee6fcf868535df2309ee2f6ea5a6563ef9786170692e6f7a6f6e2e7275",
+  "at": "2026-12-25T11:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=bolt.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f617669746f2e7275",
+  "at": "2026-12-25T11:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=win.golgoli1.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add7777772e7961686f6f2e636f6d",
+  "at": "2026-12-25T11:00:59+03:00"
  }
 ]
