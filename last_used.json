@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=day-and-night.ir.gybshdjls.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
-  "at": "2026-12-26T15:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=46.245.89.60&port=443&secret=ee37b4bdaa6b81324d07aa4ac9ec7ab431646c2e736f667439382e6972",
-  "at": "2026-12-26T15:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=45.38.60.220&port=443&secret=eeb575d84edca8549ef461f7a5a42befa67777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-12-26T15:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=78.135.73.33&port=443&secret=ee897867104f62fbcd5445d07208de66047777772e646e732d73686f702e7275",
-  "at": "2026-12-26T15:00:58+03:00"
- },
- {
   "link": "tg://proxy?server=43.201.116.188&port=443&secret=ee39d6ba5870ff4ed3c12fe8d884ffd7a2617a7572652e6d6963726f736f66742e636f6d",
   "at": "2026-12-26T16:00:58+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=speed-speed.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
   "at": "2026-12-26T22:01:11+03:00"
+ },
+ {
+  "link": "tg://proxy?server=rkn.tg&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
+  "at": "2026-12-26T23:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=otter.ashwren.xyz&port=443&secret=eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275",
+  "at": "2026-12-26T23:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=87.248.129.186&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
+  "at": "2026-12-26T23:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=stand-for-iran.ir.mausjakaqd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
+  "at": "2026-12-26T23:00:57+03:00"
  }
 ]
