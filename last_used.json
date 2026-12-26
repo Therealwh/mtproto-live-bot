@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=62.238.63.128&port=2053&secret=eee321fe5a93ea7ebe35e4aef538b65a83736c6173686e6572642e636f6d",
-  "at": "2026-12-26T07:00:54+03:00"
- },
- {
-  "link": "tg://proxy?server=akenai.tg&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
-  "at": "2026-12-26T07:00:54+03:00"
- },
- {
-  "link": "tg://proxy?server=owner-explain.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
-  "at": "2026-12-26T07:00:54+03:00"
- },
- {
-  "link": "tg://proxy?server=breezemeadow.kelpmoor.xyz&port=443&secret=eed5161be1ae90c584bb84ebd70115a9de786170692e6f7a6f6e2e7275",
-  "at": "2026-12-26T07:00:54+03:00"
- },
- {
   "link": "tg://proxy?server=cheyenne.overwrap.phthisic.teleseryeme.com&port=443&secret=ee3f9438591f486e2672a133a8e4f06e92647a656e2e7275",
   "at": "2026-12-26T08:00:58+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=78.18.40.33&port=443&secret=ee0c6d42c1302b71df389fac1cd73ed31962696c6c732e6b65726e656c6d616e616765722e636f6d",
   "at": "2026-12-26T14:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=day-and-night.ir.gybshdjls.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
+  "at": "2026-12-26T15:00:58+03:00"
+ },
+ {
+  "link": "tg://proxy?server=46.245.89.60&port=443&secret=ee37b4bdaa6b81324d07aa4ac9ec7ab431646c2e736f667439382e6972",
+  "at": "2026-12-26T15:00:58+03:00"
+ },
+ {
+  "link": "tg://proxy?server=45.38.60.220&port=443&secret=eeb575d84edca8549ef461f7a5a42befa67777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-26T15:00:58+03:00"
+ },
+ {
+  "link": "tg://proxy?server=78.135.73.33&port=443&secret=ee897867104f62fbcd5445d07208de66047777772e646e732d73686f702e7275",
+  "at": "2026-12-26T15:00:58+03:00"
  }
 ]
