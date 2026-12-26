@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=laser.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f646961646f632e6b6f6e7475722e7275",
-  "at": "2026-12-26T18:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=amir-ghalenoei-gq.ir.yfdhjderkig.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
-  "at": "2026-12-26T18:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=213.165.53.205&port=443&secret=ee53bbb5eadd2ef94a2d871c1f89be3a0a63646e332e7374617469632d63646e2e6e6574",
-  "at": "2026-12-26T18:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=n391810.tidalcache.com&port=443&secret=ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d",
-  "at": "2026-12-26T18:00:58+03:00"
- },
- {
   "link": "tg://proxy?server=skill-issue.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
   "at": "2026-12-26T19:00:58+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=vseti.lol&port=443&secret=ee2a2fde6145109dee685fb20442f2012376736574692e6c6f6c",
   "at": "2026-12-27T01:00:58+03:00"
+ },
+ {
+  "link": "tg://proxy?server=209.248.31.139&port=443&secret=ee7e9582d4451bdfb04259dbf6ae12a7a57777772e6d6963726f736f66742e636f6d",
+  "at": "2026-12-27T02:01:00+03:00"
+ },
+ {
+  "link": "tg://proxy?server=predator-artist.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
+  "at": "2026-12-27T02:01:00+03:00"
+ },
+ {
+  "link": "tg://proxy?server=pack.talebi.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
+  "at": "2026-12-27T02:01:00+03:00"
+ },
+ {
+  "link": "tg://proxy?server=free-vpn-maxvpn.maxvpn.me&port=2053&secret=eee613e5ad5a715b314a795b63ef63c0467777772e676f6f676c652e636f6d",
+  "at": "2026-12-27T02:01:00+03:00"
  }
 ]
