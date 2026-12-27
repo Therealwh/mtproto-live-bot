@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=vista.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f7362702e6e73706b2e7275",
-  "at": "2026-12-27T12:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=shadow.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d",
-  "at": "2026-12-27T12:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=apple.kelpmoor.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa9545262726f777365722e79616e6465782e7275",
-  "at": "2026-12-27T12:00:56+03:00"
- },
- {
-  "link": "tg://proxy?server=192.129.251.229&port=8443&secret=ee508e87b14cfc17b184ac69be366278837777772e636c6f756474762e627a",
-  "at": "2026-12-27T12:00:56+03:00"
- },
- {
   "link": "tg://proxy?server=bodyguard.carbuncle.martinet.teleseryerepaly.com&port=443&secret=eebc817eaa6e2f3f285cd9fb69858f2695647a656e2e7275",
   "at": "2026-12-27T13:00:57+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=i-love-boobs.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
   "at": "2026-12-27T19:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=eboulement.hierolatry.platinize.soapfish.southerner.filka.info&port=42223&secret=ee806f1e6b70f6a7c119c94ba66cee0a97647a656e2e7275",
+  "at": "2026-12-27T20:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=2.26.147.245&port=443&secret=ee1ea111de0ad024e24b9bf36998d1f1ee61646f2e67796172752e7275",
+  "at": "2026-12-27T20:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=217.28.130.54&port=8443&secret=ee5d7ca45e8a114f2ab9a5322eb65027e87777772e74616f7374616e642e636f6d",
+  "at": "2026-12-27T20:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c",
+  "at": "2026-12-27T20:00:59+03:00"
  }
 ]
