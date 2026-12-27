@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=skill-issue.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
-  "at": "2026-12-26T19:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=82.27.116.170&port=7777&secret=ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d",
-  "at": "2026-12-26T19:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b340ef99877570727a796d68702e79617374617469632e6e6574",
-  "at": "2026-12-26T19:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=cover-acid.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
-  "at": "2026-12-26T19:00:58+03:00"
- },
- {
   "link": "tg://proxy?server=216.36.108.1&port=5201&secret=ee497495a13920f0f753e80925c6f9c840617a7572652e6d6963726f736f66742e636f6d",
   "at": "2026-12-26T20:00:58+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=free-vpn-maxvpn.maxvpn.me&port=2053&secret=eee613e5ad5a715b314a795b63ef63c0467777772e676f6f676c652e636f6d",
   "at": "2026-12-27T02:01:00+03:00"
+ },
+ {
+  "link": "tg://proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465",
+  "at": "2026-12-27T03:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=79.137.196.223&port=6443&secret=eeee121e233e90f2720d1154f701937cc5b67777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-27T03:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=185.99.135.31&port=4430&secret=ee6f5287d83bff30ca701993886bb4acd67777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-27T03:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=185.166.152.208&port=8443&secret=eeda7b196690e0301b21c086c175f9165370312e696b6f726b612e736273",
+  "at": "2026-12-27T03:01:01+03:00"
  }
 ]
