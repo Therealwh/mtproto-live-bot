@@ -1,14 +1,14 @@
 {
- "time": "2026-12-27T13:32:53+03:00",
+ "time": "2026-12-27T13:35:01+03:00",
  "date_ru": "27 декабря 2026",
- "time_hm": "13:32",
+ "time_hm": "13:35",
  "sources_ok": 3,
  "sources_total": 3,
  "checked": 955,
- "tcp_alive": 936,
- "alive": 562,
+ "tcp_alive": 940,
+ "alive": 559,
  "mtproto": {
-  "ee": 420,
+  "ee": 417,
   "dd": 99,
   "classic": 43,
   "bad": 45
