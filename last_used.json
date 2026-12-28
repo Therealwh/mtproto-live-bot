@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=apollo.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f6170692e766b2e636f6d",
-  "at": "2026-12-28T00:00:55+03:00"
- },
- {
-  "link": "tg://proxy?server=shared2.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275",
-  "at": "2026-12-28T00:00:55+03:00"
- },
- {
-  "link": "tg://proxy?server=mtproto.online&port=443&secret=ee139e0ee36150c1ea3bf299796586b5457777772e7674622e7275",
-  "at": "2026-12-28T00:00:55+03:00"
- },
- {
-  "link": "tg://proxy?server=85.93.31.129&port=2053&secret=eedba2258697aaaa61f76a7d80b876fb60676f6f676c652e636f6d",
-  "at": "2026-12-28T00:00:55+03:00"
- },
- {
   "link": "tg://proxy?server=amir-ghalenoei-gq.ir.yfdhjderkig.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
   "at": "2026-12-28T01:01:04+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=ethnicity.garbageology.unalienable.teleseryerepaly.com&port=443&secret=eedd3eb34cad64c5cf10dc277942e08750647a656e2e7275",
   "at": "2026-12-28T07:00:57+03:00"
+ },
+ {
+  "link": "tg://proxy?server=lotus.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f646e732d73686f702e7275",
+  "at": "2026-12-28T08:01:08+03:00"
+ },
+ {
+  "link": "tg://proxy?server=always.for.you.ir.mausjakaqd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
+  "at": "2026-12-28T08:01:08+03:00"
+ },
+ {
+  "link": "tg://proxy?server=79.137.196.223&port=11443&secret=ee8a160975fad14b21992a65e0db4b7cfa7777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-28T08:01:08+03:00"
+ },
+ {
+  "link": "tg://proxy?server=52.220.200.88&port=9530&secret=ee990dc68eee0ecb0f4771cf1425fba665617a7572652e6d6963726f736f66742e636f6d",
+  "at": "2026-12-28T08:01:08+03:00"
  }
 ]
