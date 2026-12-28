@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=lotus.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f646e732d73686f702e7275",
-  "at": "2026-12-28T08:01:08+03:00"
- },
- {
-  "link": "tg://proxy?server=always.for.you.ir.mausjakaqd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
-  "at": "2026-12-28T08:01:08+03:00"
- },
- {
-  "link": "tg://proxy?server=79.137.196.223&port=11443&secret=ee8a160975fad14b21992a65e0db4b7cfa7777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-12-28T08:01:08+03:00"
- },
- {
-  "link": "tg://proxy?server=52.220.200.88&port=9530&secret=ee990dc68eee0ecb0f4771cf1425fba665617a7572652e6d6963726f736f66742e636f6d",
-  "at": "2026-12-28T08:01:08+03:00"
- },
- {
   "link": "tg://proxy?server=as.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b",
   "at": "2026-12-28T09:00:57+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=always.for.you.ir.mausjakaqd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d",
   "at": "2026-12-28T16:01:05+03:00"
+ },
+ {
+  "link": "tg://proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665",
+  "at": "2026-12-28T17:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=grovelark.heronglade.space&port=443&secret=eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275",
+  "at": "2026-12-28T17:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=aaa.pikov.online&port=443&secret=eef5e5f9cdd1221f3e3664ab39ee24a8186161612e70696b6f762e6f6e6c696e65",
+  "at": "2026-12-28T17:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=144.31.214.17&port=12443&secret=ee58aba87ec920b3890dd18ebf4ec5bf4c6672312e616e6b6f76706e2e6f6e6c696e65",
+  "at": "2026-12-28T17:01:01+03:00"
  }
 ]
