@@ -1,16 +1,16 @@
 {
- "time": "2026-12-29T03:48:57+03:00",
+ "time": "2026-12-29T03:51:21+03:00",
  "date_ru": "29 декабря 2026",
- "time_hm": "03:48",
- "sources_ok": 3,
+ "time_hm": "03:51",
+ "sources_ok": 2,
  "sources_total": 3,
- "checked": 948,
- "tcp_alive": 937,
- "alive": 567,
+ "checked": 916,
+ "tcp_alive": 904,
+ "alive": 527,
  "mtproto": {
-  "ee": 416,
+  "ee": 377,
   "dd": 86,
-  "classic": 65,
+  "classic": 64,
   "bad": 50
  }
 }
