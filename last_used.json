@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=87.248.129.201&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
-  "at": "2026-12-29T03:01:19+03:00"
- },
- {
-  "link": "tg://proxy?server=mini.lavazemi4.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
-  "at": "2026-12-29T03:01:19+03:00"
- },
- {
-  "link": "tg://proxy?server=rightel.ir-mci.ir-irancell.ir.the-nice-mtproto.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e697374617469632e666172616b61762e636f6d",
-  "at": "2026-12-29T03:01:19+03:00"
- },
- {
-  "link": "tg://proxy?server=room.coworcker.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
-  "at": "2026-12-29T03:01:19+03:00"
- },
- {
   "link": "tg://proxy?server=mirage.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d",
   "at": "2026-12-29T04:01:14+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=31.77.57.248&port=443&secret=ee68e32015794244550fdc96f22d6f8fd07777772e6d6963726f736f66742e636f6d",
   "at": "2026-12-29T10:39:55+03:00"
+ },
+ {
+  "link": "tg://proxy?server=esplanade.poker.unconsecrated.pinoywebtv.com&port=443&secret=ee8704bc882dc9454091bf7b21ea16e76c647a656e2e7275",
+  "at": "2026-12-29T11:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=zephyr.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f7269612e7275",
+  "at": "2026-12-29T11:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665",
+  "at": "2026-12-29T11:00:56+03:00"
+ },
+ {
+  "link": "tg://proxy?server=apollo.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f6170692e766b2e636f6d",
+  "at": "2026-12-29T11:00:56+03:00"
  }
 ]
