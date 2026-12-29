@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=max.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d",
-  "at": "2026-12-29T09:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267",
-  "at": "2026-12-29T09:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=fox.kelpmoor.xyz&port=8443&secret=ee4de8688eb87423566f7282cf0fa954526f7a6f6e2e7275",
-  "at": "2026-12-29T09:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=thistle.sorrelbay.xyz&port=8443&secret=ee30b31a38258841ebc8f64c7be4f6eb816f7a6f6e2e7275",
-  "at": "2026-12-29T09:00:58+03:00"
- },
- {
   "link": "tg://proxy?server=astra.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f647a656e2e7275",
   "at": "2026-12-29T10:39:55+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=y0u-found-a-way-ou7-of-gorphosts-lockd0wn.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
   "at": "2026-12-29T18:01:21+03:00"
+ },
+ {
+  "link": "tg://proxy?server=103.190.233.20&port=443&secret=ee00000000000000000000000000000000636c6f7564666c6172652e636f6d",
+  "at": "2026-12-29T19:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=146.103.57.52&port=443&secret=ee3f3029ccbc44a2e45ed7c195017c1dae617a7572652e6d6963726f736f66742e636f6d",
+  "at": "2026-12-29T19:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=horizon.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f6170692e766b2e636f6d",
+  "at": "2026-12-29T19:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=79.137.196.223&port=18443&secret=eefd7ec32323aa5b4fc5cdd6b7dd28836a7777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-29T19:01:01+03:00"
  }
 ]
