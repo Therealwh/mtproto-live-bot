@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=matrixxx.top&port=853&secret=eee4508d288bf81791177a2f5e73ac06cf6d617472697878782e746f70",
-  "at": "2026-12-31T05:01:17+03:00"
- },
- {
-  "link": "tg://proxy?server=31.76.240.2&port=8443&secret=ee322f4b1aa92ede1744c465edaf0f47e36d61782e6d616b736d716b732e6f6e6c696e65",
-  "at": "2026-12-31T05:01:17+03:00"
- },
- {
-  "link": "tg://proxy?server=brabble.pronate.teehee.teleseryegroup.com&port=443&secret=eef1ca264d6cacfb7b8717d41c96dc2e7d647a656e2e7275",
-  "at": "2026-12-31T05:01:17+03:00"
- },
- {
-  "link": "tg://proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665",
-  "at": "2026-12-31T05:01:17+03:00"
- },
- {
   "link": "tg://proxy?server=0xb00b5.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
   "at": "2026-12-31T06:01:02+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=fluctuant.migration.palsy.pinoywebtv.com&port=443&secret=ee9280f583ff78c356fe69766ad320356c647a656e2e7275",
   "at": "2026-12-31T12:01:01+03:00"
+ },
+ {
+  "link": "tg://proxy?server=79.137.196.223&port=14443&secret=ee9e28cf588967add684c5e759fea036d47777772e636c6f7564666c6172652e636f6d",
+  "at": "2026-12-31T13:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=666.loplopp.online&port=443&secret=ee0e4390d36e8978a06b22860bce0bd06f3636362e6c6f706c6f70702e6f6e6c696e65",
+  "at": "2026-12-31T13:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=m4in-fr4mes-are-comp1ex-but-cut3.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
+  "at": "2026-12-31T13:00:59+03:00"
+ },
+ {
+  "link": "tg://proxy?server=80.47.31.57&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363",
+  "at": "2026-12-31T13:00:59+03:00"
  }
 ]
