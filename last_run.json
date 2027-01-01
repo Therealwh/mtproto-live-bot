@@ -1,16 +1,16 @@
 {
- "time": "2027-01-01T17:25:20+03:00",
+ "time": "2027-01-01T17:27:03+03:00",
  "date_ru": "1 января 2027",
- "time_hm": "17:25",
+ "time_hm": "17:27",
  "sources_ok": 3,
  "sources_total": 3,
  "checked": 967,
  "tcp_alive": 937,
- "alive": 583,
+ "alive": 587,
  "mtproto": {
-  "ee": 436,
+  "ee": 437,
   "dd": 93,
-  "classic": 54,
+  "classic": 57,
   "bad": 39
  }
 }
