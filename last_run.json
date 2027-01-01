@@ -1,7 +1,7 @@
 {
- "time": "2027-01-01T17:17:07+03:00",
+ "time": "2027-01-01T17:18:50+03:00",
  "date_ru": "1 января 2027",
- "time_hm": "17:17",
+ "time_hm": "17:18",
  "sources_ok": 3,
  "sources_total": 3,
  "checked": 967,
@@ -9,8 +9,8 @@
  "alive": 586,
  "mtproto": {
   "ee": 437,
-  "dd": 94,
-  "classic": 55,
+  "dd": 91,
+  "classic": 58,
   "bad": 39
  }
 }
