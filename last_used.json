@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466",
-  "at": "2027-01-01T06:01:05+03:00"
- },
- {
-  "link": "tg://proxy?server=193.23.213.135&port=8443&secret=ee69ddd419c3b2269c2959013a2265f734786170692e6f7a6f6e2e7275",
-  "at": "2027-01-01T06:01:05+03:00"
- },
- {
-  "link": "tg://proxy?server=176.57.69.182&port=53627&secret=ee42eb79c1df22d7be6de261ce63082a4d31632e7275",
-  "at": "2027-01-01T06:01:05+03:00"
- },
- {
-  "link": "tg://proxy?server=glow.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f676c6f772e7465616c62726961722e78797a",
-  "at": "2027-01-01T06:01:05+03:00"
- },
- {
   "link": "tg://proxy?server=lark.tealbriar.xyz&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b356c61726b2e7465616c62726961722e78797a",
   "at": "2027-01-01T07:00:52+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970",
   "at": "2027-01-01T13:00:53+03:00"
+ },
+ {
+  "link": "tg://proxy?server=1.fixprice.online&port=443&secret=eecaab8aa7d969dbdb8a28fd187e52e26c312e66697870726963652e6f6e6c696e65",
+  "at": "2027-01-01T14:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=pine.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f70696e652e7465616c62726961722e78797a",
+  "at": "2027-01-01T14:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=t02.b.qaz.it.com&port=443&secret=eed1562f51f9294ece3bcfafde154da5fa6170692e74696d657765622e636c6f7564",
+  "at": "2027-01-01T14:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=horizon.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f686f72697a6f6e2e7465616c62726961722e78797a",
+  "at": "2027-01-01T14:00:54+03:00"
  }
 ]
