@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=1.fixprice.online&port=443&secret=eecaab8aa7d969dbdb8a28fd187e52e26c312e66697870726963652e6f6e6c696e65",
-  "at": "2027-01-01T14:00:54+03:00"
- },
- {
-  "link": "tg://proxy?server=pine.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f70696e652e7465616c62726961722e78797a",
-  "at": "2027-01-01T14:00:54+03:00"
- },
- {
-  "link": "tg://proxy?server=t02.b.qaz.it.com&port=443&secret=eed1562f51f9294ece3bcfafde154da5fa6170692e74696d657765622e636c6f7564",
-  "at": "2027-01-01T14:00:54+03:00"
- },
- {
-  "link": "tg://proxy?server=horizon.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f686f72697a6f6e2e7465616c62726961722e78797a",
-  "at": "2027-01-01T14:00:54+03:00"
- },
- {
   "link": "tg://proxy?server=intercom.mope.stoppage.teleseryestv.com&port=443&secret=eee9b3d6538064741ec64e9611e309065a647a656e2e7275",
   "at": "2027-01-01T15:00:54+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=who-are-you.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
   "at": "2027-01-01T21:00:53+03:00"
+ },
+ {
+  "link": "tg://proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b340ef99877570727a796d68702e79617374617469632e6e6574",
+  "at": "2027-01-01T22:00:51+03:00"
+ },
+ {
+  "link": "tg://proxy?server=thunder.heronglade.space&port=443&secret=eecb583feec28443b065f8a1f3df502eea786170692e6f7a6f6e2e7275",
+  "at": "2027-01-01T22:00:51+03:00"
+ },
+ {
+  "link": "tg://proxy?server=87.248.129.221&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
+  "at": "2027-01-01T22:00:51+03:00"
+ },
+ {
+  "link": "tg://proxy?server=irancell-mci.ir.gybshdjls.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
+  "at": "2027-01-01T22:00:51+03:00"
  }
 ]
