@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=bo.lock1.app&port=443&secret=eec1aebaaa77ae20912ecb4a4ff72adc6f706574726f766963682e7275",
-  "at": "2026-12-31T23:00:52+03:00"
- },
- {
-  "link": "tg://proxy?server=cdnbarrel.org&port=443&secret=ee7e417407b715ff26d9fafff34e31a33b686f66662e7275",
-  "at": "2026-12-31T23:00:52+03:00"
- },
- {
-  "link": "tg://proxy?server=79.137.196.223&port=21443&secret=ee70d02df07ecb5669b6eb010aba55eab07777772e636c6f7564666c6172652e636f6d",
-  "at": "2026-12-31T23:00:52+03:00"
- },
- {
-  "link": "tg://proxy?server=spark.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f737061726b2e7465616c62726961722e78797a",
-  "at": "2026-12-31T23:00:52+03:00"
- },
- {
   "link": "tg://proxy?server=209.248.31.141&port=443&secret=eedd5cd5444d89c19afc998e62372eae407777772e6d6963726f736f66742e636f6d",
   "at": "2027-01-01T00:00:58+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=glow.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f676c6f772e7465616c62726961722e78797a",
   "at": "2027-01-01T06:01:05+03:00"
+ },
+ {
+  "link": "tg://proxy?server=lark.tealbriar.xyz&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b356c61726b2e7465616c62726961722e78797a",
+  "at": "2027-01-01T07:00:52+03:00"
+ },
+ {
+  "link": "tg://proxy?server=beacon.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f626561636f6e2e7465616c62726961722e78797a",
+  "at": "2027-01-01T07:00:52+03:00"
+ },
+ {
+  "link": "tg://proxy?server=79.137.196.223&port=2443&secret=eeeed28dc05b23b7ccba27a3d352abf1467c7777772e636c6f7564666c6172652e636f6d",
+  "at": "2027-01-01T07:00:52+03:00"
+ },
+ {
+  "link": "tg://proxy?server=he.67.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d",
+  "at": "2027-01-01T07:00:52+03:00"
  }
 ]
