@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=209.248.31.141&port=443&secret=eedd5cd5444d89c19afc998e62372eae407777772e6d6963726f736f66742e636f6d",
-  "at": "2027-01-01T00:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=win.golgoli1.co.uk&port=2053&secret=ee1603010200010001fc030386e24c3add7777772e7961686f6f2e636f6d",
-  "at": "2027-01-01T00:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=yostavpn.casacam.net&port=443&secret=eedfee0528baf2cee78ccbb2bc884c9fe6796f73746176706e2e6361736163616d2e6e6574",
-  "at": "2027-01-01T00:00:58+03:00"
- },
- {
-  "link": "tg://proxy?server=eboulement.hierolatry.platinize.soapfish.southerner.filka.info&port=42223&secret=ee806f1e6b70f6a7c119c94ba66cee0a97647a656e2e7275",
-  "at": "2027-01-01T00:00:58+03:00"
- },
- {
   "link": "tg://proxy?server=beest-sellerst.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
   "at": "2027-01-01T01:00:52+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=he.67.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d",
   "at": "2027-01-01T07:00:52+03:00"
+ },
+ {
+  "link": "tg://proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465",
+  "at": "2027-01-01T08:00:52+03:00"
+ },
+ {
+  "link": "tg://proxy?server=gany40.ashwren.xyz&port=8443&secret=ee302cabde68f0b8c57ca48b73072cd27662726f777365722e79616e6465782e7275",
+  "at": "2027-01-01T08:00:52+03:00"
+ },
+ {
+  "link": "tg://proxy?server=esplanade.poker.unconsecrated.pinoywebtv.com&port=443&secret=ee8704bc882dc9454091bf7b21ea16e76c647a656e2e7275",
+  "at": "2027-01-01T08:00:52+03:00"
+ },
+ {
+  "link": "tg://proxy?server=roy.gamerha.co.uk&port=23&secret=eed0d6e111bada5511fcce9584deadbeef61636d2e6f7267",
+  "at": "2027-01-01T08:00:52+03:00"
  }
 ]
