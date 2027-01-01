@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465",
-  "at": "2027-01-01T08:00:52+03:00"
- },
- {
-  "link": "tg://proxy?server=gany40.ashwren.xyz&port=8443&secret=ee302cabde68f0b8c57ca48b73072cd27662726f777365722e79616e6465782e7275",
-  "at": "2027-01-01T08:00:52+03:00"
- },
- {
-  "link": "tg://proxy?server=esplanade.poker.unconsecrated.pinoywebtv.com&port=443&secret=ee8704bc882dc9454091bf7b21ea16e76c647a656e2e7275",
-  "at": "2027-01-01T08:00:52+03:00"
- },
- {
-  "link": "tg://proxy?server=roy.gamerha.co.uk&port=23&secret=eed0d6e111bada5511fcce9584deadbeef61636d2e6f7267",
-  "at": "2027-01-01T08:00:52+03:00"
- },
- {
   "link": "tg://proxy?server=87.248.129.216&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
   "at": "2027-01-01T09:00:53+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=arrivals.fibrogenesis.mescal.pinoywebtv.com&port=443&secret=ee9353377ad19057817fbb0fbb759cb677647a656e2e7275",
   "at": "2027-01-01T15:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=ams2.tlgfast.com&port=443&secret=ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d",
+  "at": "2027-01-01T16:00:53+03:00"
+ },
+ {
+  "link": "tg://proxy?server=malopo59.ashwren.xyz&port=443&secret=ee7f5e771494e85b136c03fd8ed176b77b62726f777365722e79616e6465782e7275",
+  "at": "2027-01-01T16:00:53+03:00"
+ },
+ {
+  "link": "tg://proxy?server=jtproxy.life&port=443&secret=eef0050d30441bab41f60acae779df0c40766473696e612e7275",
+  "at": "2027-01-01T16:00:53+03:00"
+ },
+ {
+  "link": "tg://proxy?server=zenith.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f7a656e6974682e7465616c62726961722e78797a",
+  "at": "2027-01-01T16:00:53+03:00"
  }
 ]
