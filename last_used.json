@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=plotful.tram.unworkmanlike.teleseryegroup.com&port=443&secret=ee89ce03ebdcd602e796a037dc7b2a5d33647a656e2e7275",
-  "at": "2027-01-02T04:00:51+03:00"
- },
- {
-  "link": "tg://proxy?server=78.18.40.33&port=443&secret=ee0c6d42c1302b71df389fac1cd73ed31962696c6c732e6b65726e656c6d616e616765722e636f6d",
-  "at": "2027-01-02T04:00:51+03:00"
- },
- {
-  "link": "tg://proxy?server=91.234.147.235&port=2021&secret=ee00000000000000000000000000000000626973636f7474692e79656b74616e65742e636f6d",
-  "at": "2027-01-02T04:00:51+03:00"
- },
- {
-  "link": "tg://proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
-  "at": "2027-01-02T04:00:51+03:00"
- },
- {
   "link": "tg://proxy?server=day-and-night.ir.gybshdjls.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
   "at": "2027-01-02T05:00:51+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=38.173.252.232&port=443&secret=ee287b474ca46299cf0dce2cff069564887777772e69626d2e636f6d",
   "at": "2027-01-02T11:00:51+03:00"
+ },
+ {
+  "link": "tg://proxy?server=palm.ashwren.xyz&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275",
+  "at": "2027-01-02T12:00:52+03:00"
+ },
+ {
+  "link": "tg://proxy?server=wbs.regmail.org&port=443&secret=ee5610dcb9c93a1c5dd38d965b0462ad2c7762732e7265676d61696c2e6f7267",
+  "at": "2027-01-02T12:00:52+03:00"
+ },
+ {
+  "link": "tg://proxy?server=52.220.200.88&port=9530&secret=ee990dc68eee0ecb0f4771cf1425fba665617a7572652e6d6963726f736f66742e636f6d",
+  "at": "2027-01-02T12:00:52+03:00"
+ },
+ {
+  "link": "tg://proxy?server=0xb00b5.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b",
+  "at": "2027-01-02T12:00:52+03:00"
  }
 ]
