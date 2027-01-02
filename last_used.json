@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=he.67.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d",
-  "at": "2027-01-02T10:00:53+03:00"
- },
- {
-  "link": "tg://proxy?server=166.0.28.182&port=443&secret=ee91c2a0aabb2de7154e28b743607b92b074672e64616e766f726b2e7375",
-  "at": "2027-01-02T10:00:53+03:00"
- },
- {
-  "link": "tg://proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665",
-  "at": "2027-01-02T10:00:53+03:00"
- },
- {
-  "link": "tg://proxy?server=mine.talebi.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
-  "at": "2027-01-02T10:00:53+03:00"
- },
- {
   "link": "tg://proxy?server=chak-chak.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
   "at": "2027-01-02T11:00:51+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=beacon.heronglade.space&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275",
   "at": "2027-01-02T17:00:52+03:00"
+ },
+ {
+  "link": "tg://proxy?server=66.187.6.244&port=8443&secret=eed6d155dc3f345d60f8dfd04fd23d003b646c2e676f6f676c652e636f6d",
+  "at": "2027-01-02T18:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=always.for.you.ir.mausjakaqd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e697374617469632e666172616b61762e636f6d",
+  "at": "2027-01-02T18:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=mkima.davay.click&port=443&secret=ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b",
+  "at": "2027-01-02T18:00:54+03:00"
+ },
+ {
+  "link": "tg://proxy?server=2.27.12.116&port=443&secret=ee19130c695cf699d93f5a31ecf380d4426d742e736b6f746f62617a2e7275",
+  "at": "2027-01-02T18:00:54+03:00"
  }
 ]
