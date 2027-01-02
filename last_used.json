@@ -1,21 +1,5 @@
 [
  {
-  "link": "tg://proxy?server=telegram.best.ir.heazshddd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d",
-  "at": "2027-01-01T23:00:53+03:00"
- },
- {
-  "link": "tg://proxy?server=s2.forwardmt.com&port=2087&secret=ee9a65cb7efd7a4f5b4bf87b6c5de26931636c6f7564666c6172652e636f6d",
-  "at": "2027-01-01T23:00:53+03:00"
- },
- {
-  "link": "tg://proxy?server=prism.ashwren.xyz&port=443&secret=ee07777dab17a2b6ca34206f724ecf161b6f7a6f6e2e7275",
-  "at": "2027-01-01T23:00:53+03:00"
- },
- {
-  "link": "tg://proxy?server=79.137.196.223&port=9443&secret=eeeed3431eaef666469f9beb5286a544d96f7777772e636c6f7564666c6172652e636f6d",
-  "at": "2027-01-01T23:00:53+03:00"
- },
- {
   "link": "tg://proxy?server=crystal.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f6372797374616c2e7465616c62726961722e78797a",
   "at": "2027-01-02T00:00:52+03:00"
  },
@@ -126,5 +110,21 @@
  {
   "link": "tg://proxy?server=harbor.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f686172626f722e7465616c62726961722e78797a",
   "at": "2027-01-02T06:01:17+03:00"
+ },
+ {
+  "link": "tg://proxy?server=194.59.221.90&port=8444&secret=ee7577a125c7ad9c1d711adb2ebd0f6efc6465636174686c6f6e2e636f6d",
+  "at": "2027-01-02T07:00:51+03:00"
+ },
+ {
+  "link": "tg://proxy?server=meadowsnow.sorrelbay.xyz&port=443&secret=ee2a72fc96a918d760d68fa48783cb17fe62726f777365722e79616e6465782e7275",
+  "at": "2027-01-02T07:00:51+03:00"
+ },
+ {
+  "link": "tg://proxy?server=barococo.delftware.tar.pinoyteleseryeonline.com&port=443&secret=eedd489af81e4d341067037cecf26e83f6647a656e2e7275",
+  "at": "2027-01-02T07:00:51+03:00"
+ },
+ {
+  "link": "tg://proxy?server=193.23.212.127&port=8443&secret=eee37d2ac00492bf7c77672c84a4a00c43786170692e6f7a6f6e2e7275",
+  "at": "2027-01-02T07:00:51+03:00"
  }
 ]
